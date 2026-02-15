@@ -27,6 +27,12 @@ curl -fsSL https://ocx.kdco.dev/install.sh | sh
 
 # Or via npm (any platform)
 npm install -g ocx
+
+# Or via Nix flakes (macOS/Linux)
+nix run github:kdcokenny/ocx -- --help
+
+# Or install to your profile (persistent)
+nix profile install github:kdcokenny/ocx
 ```
 
 The install script handles PATH configuration automatically or prints instructions if manual setup is needed.

@@ -10,5 +10,11 @@ dist/
 .turbo/
 workers/kdco-registry/dist/
 
+# Nix
+result/
+
 # Coverage
 coverage/
+
+# OCX plans (generated)
+.opencode/plans/

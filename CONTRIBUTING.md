@@ -79,6 +79,24 @@ bun run scripts/build.ts         # Build JS
 bun run scripts/build-binary.ts  # Build standalone binaries
 ```
 
+### Testing Nix Flake
+
+```bash
+# Build the flake locally
+nix build .#ocx
+
+# Test the built binary
+./result/bin/ocx --help
+
+# Run with a specific version
+nix run github:kdcokenny/ocx@v1.4.6 -- --help
+
+# Update flake lock to latest version
+nix flake update
+```
+
+**Note:** The Nix flake uses GitHub release binaries. Version is locked in `flake.lock` - use `nix flake update` to get the latest version. When changing the version, run `nix flake update` to fetch the correct binary hash for your platform.
+
 ### Running Tests
 
 ```bash
